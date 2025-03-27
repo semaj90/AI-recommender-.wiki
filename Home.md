@@ -3,5 +3,5 @@
 # Welcome to the AI-recommender- wiki!
 ## AI house designer, fashion, comfort.
 
-### Something like this, the scene from Fight Club, that possibly asks budget, or already has bank account permissions and recommends items to buy
+### Something like this, the scene from Fight Club, that possibly asks budget, or already has bank account permissions and recommends items to buy based on likes, preferences, or a user submitted prompt? 
 https://www.youtube.com/watch?v=exL51n3py6g
